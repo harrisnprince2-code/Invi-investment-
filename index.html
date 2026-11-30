@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>INVI | Investment Information</title>
+
 <style>
 * {
     margin: 0;
@@ -11,10 +13,12 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
+
 body {
     background: #f4f8f5;
     color: #183b27;
 }
+
 header {
     background: #064b25;
     color: white;
@@ -23,23 +27,27 @@ header {
     align-items: center;
     justify-content: space-between;
 }
+
 .logo {
     font-size: 38px;
     font-weight: 900;
     letter-spacing: 5px;
 }
+
 .logo small {
     display: block;
     font-size: 9px;
     letter-spacing: 2px;
     color: #b5eac5;
 }
+
 nav {
     background: white;
     padding: 17px 5px;
     text-align: center;
     box-shadow: 0 2px 8px #ddd;
 }
+
 nav a {
     color: #07552a;
     text-decoration: none;
@@ -47,21 +55,25 @@ nav a {
     font-size: 13px;
     font-weight: bold;
 }
+
 .hero {
     background: linear-gradient(135deg,#063f20,#159447);
     color: white;
     text-align: center;
     padding: 90px 20px;
 }
+
 .hero h1 {
     font-size: 38px;
     margin-bottom: 20px;
 }
+
 .hero p {
     line-height: 1.8;
     max-width: 550px;
     margin: auto;
 }
+
 .btn {
     display: inline-block;
     background: white;
@@ -72,11 +84,13 @@ nav a {
     font-weight: bold;
     margin-top: 25px;
 }
+
 .container {
     max-width: 950px;
     margin: 40px auto;
     padding: 15px;
 }
+
 .card {
     background: white;
     padding: 30px;
@@ -84,28 +98,34 @@ nav a {
     margin-bottom: 25px;
     box-shadow: 0 4px 15px rgba(0,0,0,.06);
 }
+
 .card h2 {
     color: #087333;
     margin-bottom: 18px;
 }
+
 .card p {
     line-height: 1.9;
     color: #526257;
 }
+
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
     gap: 18px;
 }
+
 .feature {
     background: #edf7ef;
     padding: 24px;
     border-radius: 10px;
 }
+
 .feature h3 {
     color: #087333;
     margin-bottom: 12px;
 }
+
 input, textarea {
     width: 100%;
     padding: 15px;
@@ -114,6 +134,7 @@ input, textarea {
     border-radius: 7px;
     font-size: 15px;
 }
+
 button {
     background: #087333;
     color: white;
@@ -124,6 +145,7 @@ button {
     font-size: 16px;
     font-weight: bold;
 }
+
 .notice {
     background: #edf7ef;
     padding: 17px;
@@ -132,6 +154,7 @@ button {
     line-height: 1.7;
     font-size: 13px;
 }
+
 footer {
     background: #063d20;
     color: white;
@@ -139,10 +162,12 @@ footer {
     padding: 40px 20px;
     line-height: 2;
 }
+
 @media(max-width:500px) {
     .hero h1 {
         font-size: 30px;
     }
+
     nav a {
         margin: 5px;
         font-size: 11px;
@@ -150,13 +175,16 @@ footer {
 }
 </style>
 </head>
+
 <body>
+
 <header>
     <div class="logo">
         INVI
         <small>INVESTMENT INFORMATION</small>
     </div>
 </header>
+
 <nav>
     <a href="#home">HOME</a>
     <a href="#about">ABOUT</a>
@@ -164,18 +192,24 @@ footer {
     <a href="#enquiry">ENQUIRIES</a>
     <a href="#contact">CONTACT</a>
 </nav>
+
 <section class="hero" id="home">
     <h1>Welcome to INVI</h1>
+
     <p>
         A professional investment information
         platform focused on transparency,
         accountability and investor communication.
     </p>
+
     <a href="#about" class="btn">Explore INVI</a>
 </section>
+
 <div class="container">
+
 <section class="card" id="about">
     <h2>About INVI</h2>
+
     <p>
         INVI is an investment information platform
         designed to provide accessible company
@@ -184,9 +218,12 @@ footer {
         and clear investor information.
     </p>
 </section>
+
 <section class="card" id="services">
     <h2>Our Services</h2>
+
     <div class="grid">
+
         <div class="feature">
             <h3>Investment Information</h3>
             <p>
@@ -194,6 +231,7 @@ footer {
                 opportunities, terms and conditions.
             </p>
         </div>
+
         <div class="feature">
             <h3>Investor Support</h3>
             <p>
@@ -201,6 +239,7 @@ footer {
                 documentation and enquiries.
             </p>
         </div>
+
         <div class="feature">
             <h3>Account Enquiries</h3>
             <p>
@@ -208,27 +247,39 @@ footer {
                 investment records through support.
             </p>
         </div>
+
     </div>
 </section>
+
 <section class="card" id="enquiry">
+
     <h2>Investor Enquiries</h2>
+
     <p>
         Contact our team to request information
         about your investment records.
     </p>
+
     <form onsubmit="event.preventDefault(); alert('Please contact the company's independently verified support channel to submit your enquiry. This demonstration form does not transmit or verify information.');">
+
         <input type="text"
         placeholder="Full Name" required>
+
         <input type="email"
         placeholder="Email Address" required>
+
         <input type="text"
         placeholder="Investment Reference (optional)">
+
         <textarea rows="4"
         placeholder="Your Enquiry"></textarea>
+
         <button type="submit">
             Submit Enquiry
         </button>
+
     </form>
+
     <div class="notice">
         <strong>Security Notice:</strong>
         Never share your password, OTP or banking
@@ -237,21 +288,32 @@ footer {
         company records. No undisclosed release
         payments should be requested.
     </div>
+
 </section>
+
 <section class="card" id="contact">
+
     <h2>Contact INVI</h2>
+
     <p>
         For company information and investor
         enquiries, please use independently
         verified company contact channels.
     </p>
+
 </section>
+
 </div>
+
 <footer>
     <h2>INVI</h2>
     Investment Information Platform
+
     <br>
+
     © 2026 INVI. All Rights Reserved.
+
 </footer>
+
 </body>
 </html>
